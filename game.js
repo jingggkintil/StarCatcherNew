@@ -1,5 +1,5 @@
 'use strict';
-const CONFIG={duration:60,speed:460,spawnEvery:0.58,meteorChance:0.25,starScore:10};
+const CONFIG={duration:30,speed:460,spawnEvery:0.58,meteorChance:0.25,starScore:20};
 const canvas=document.querySelector('#game'),ctx=canvas.getContext('2d');
 const hud={score:document.querySelector('#score'),lives:document.querySelector('#lives'),time:document.querySelector('#time'),best:document.querySelector('#best'),combo:document.querySelector('#combo'),status:document.querySelector('#status'),start:document.querySelector('#start'),pause:document.querySelector('#pause')};
 const starImage=new Image();starImage.src='./assets/star.svg';
